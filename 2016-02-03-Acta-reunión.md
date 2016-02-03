@@ -6,6 +6,9 @@ Ana Bravo Mediavilla
 
 Mónica Cueva González
 
-Adrián Lumbreras
+Adrián García Lumbreras
 
 # Acuerdos adoptados
+Base de datos HSQLdb
+Editar autores README
+
