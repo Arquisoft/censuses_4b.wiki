@@ -9,6 +9,8 @@ Mónica Cueva González
 Adrián García Lumbreras
 
 # Acuerdos adoptados
-Base de datos HSQLdb
-Editar autores README
+
+Para este sistema vamos a utilizar una base de datos HSQLdb, nos pondremos en contacto con el grupo 4b2 para tener una base de datos semejante. Así en un futuro no hará falta hacer modificaciones.
+
+Ana es la encargada de realizar la funcionalidad de leer los datos de un excel desde java gracias a la librería Apache POI.
 
